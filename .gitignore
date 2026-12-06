@@ -1,0 +1,7 @@
+/target/
+/lsm_data/
+/datos/
+/datos-prueba/
+*.wal
+*.sst
+*.tmp
